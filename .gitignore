@@ -1,0 +1,17 @@
+# === BACKEND BUILD FILES ===
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# === FRONTEND BUILD FILES ===
+frontend/node_modules/
+frontend/dist/
+
+# === SYSTEM FILES ===
+.DS_Store
+logs/
+*.log
+
+# === ENVIRONMENT FILES ===
+*.env
